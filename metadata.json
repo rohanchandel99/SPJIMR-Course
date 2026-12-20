@@ -1,0 +1,6 @@
+{
+  "name": "Pathwise Commute Planner",
+  "description": "AI-powered personal commute planner and smart travel agent with real-time weather, traffic-aware routing, backward departure calculation, 3-hour advance notifications, and multi-modal route comparison.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
